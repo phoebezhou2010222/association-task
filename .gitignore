@@ -1,0 +1,6 @@
+.DS_Store
+__MACOSX/
+data/*
+!data/.gitkeep
+rlwm-*.csv
+rlwm-*.json

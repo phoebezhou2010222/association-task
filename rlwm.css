@@ -1,0 +1,20 @@
+/* Only RLWM-specific visual styling; jspsych.css retains Lucy's default UI. */
+body { margin:0; }
+#startup { text-align:center; margin:12vh auto; max-width:42rem; font-family:Arial,sans-serif; }
+.jspsych-content {max-width:90vw;}
+.preview {display:flex; align-items:center; justify-content:center; gap:18px; flex-wrap:wrap; margin:24px auto;}
+.preview img {width:140px;height:140px;object-fit:contain;}
+#jspsych-image-keyboard-response-stimulus, .rlwm-feedback-image {
+  display:block; margin:0 auto; max-width:76vw; max-height:58vh; object-fit:contain; outline:10px solid transparent;
+}
+.rlwm-feedback-image.correct, .feedback-example.correct {outline-color:#238636;}
+.rlwm-feedback-image.incorrect, .feedback-example.incorrect {outline-color:#c92a2a;}
+.rlwm-feedback-image.missed, .feedback-example.missed {
+  outline-color:#777;
+}
+.rlwm-feedback-frame {position:relative;}
+.rlwm-feedback-label.missed {position:absolute;top:100%;left:0;right:0;margin:22px 0 0;color:#555;font-size:15px;text-align:center;}
+.finger-guides {display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:15px auto;}
+.finger-guides img {width:min(360px,40vw);height:auto;object-fit:contain;}
+.feedback-examples {display:flex;justify-content:center;gap:42px;flex-wrap:wrap;margin:30px auto 10px;}
+.feedback-example {width:min(180px,30vw);height:auto;outline:10px solid transparent;}

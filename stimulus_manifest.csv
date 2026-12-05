@@ -1,0 +1,122 @@
+category,folderseq,imageseq,role,filename,source_file,source_archive,source_dimensions,normative_filename,match_status,normative_phase,modal_name,familiarity,visual_complexity,did_not_recognize_pct,category_agreement_pct
+office_supplies,0,1,practice,1.jpg,stapler03a.jpg,Archive(2).zip,2000x2000,stapler03a,exact filename,2010,Stapler,4.487,2.308,0.0,94
+office_supplies,0,2,practice,2.jpg,eraser.jpg,Archive1.zip,2000x2000,eraser,exact filename,2010,Eraser,4.333,1.872,0.0,97
+office_supplies,0,3,reserve,3.jpg,calculator01.jpg,Archive.zip,2000x2000,calculator01,exact filename,2010,Calculator,4.333,3.128,0.0,56
+office_supplies,0,4,reserve,4.jpg,scissors01.jpg,Archive(2).zip,2000x2000,scissors01,exact filename,2010,Scissors *,4.538,2.513,0.0,56
+office_supplies,0,5,reserve,5.jpg,notebook03a.jpg,Archive(1).zip,2000x2000,notebook03a,exact filename,2010,Notebook,4.333,2.105,0.0,100
+office_supplies,0,6,reserve,6.jpg,clipboard.jpg,Archive.zip,2000x2000,clipboard,exact filename,2010,Clipboard,4.077,2.079,0.0,100
+office_supplies,0,7,reserve,7.jpg,paperclip01b.jpg,Archive(1).zip,2000x2000,paperclip01b,exact filename,2010,Paper clip,4.077,2.128,0.0,97
+office_supplies,0,8,reserve,8.jpg,pencil01.jpg,Archive(1).zip,2000x2000,pencil01,exact filename,2010,Pencil *,4.667,1.868,0.0,94
+office_supplies,0,9,reserve,9.jpg,gluestick.jpg,Archive1.zip,2000x2000,gluestick,exact filename,2010,Glue stick,4.051,2.154,0.0,82
+office_supplies,0,10,reserve,10.jpg,scotchtape.jpg,Archive(2).zip,2000x2000,scotchtape,exact filename,2010,Scotch tape,4.526,2.135,0.0,94
+office_supplies,0,11,reserve,11.jpg,envelope03a.jpg,Archive1.zip,2000x2000,envelope03a,exact filename,2010,Envelope *,4.605,1.816,0.0,94
+animals,1,1,default_ns5,1.jpg,africanelephant.jpg,Archive.zip,2000x2000,africanelephant,exact filename,2014,elephant,4.48,2.95,0.0,100
+animals,1,2,default_ns5,2.jpg,giraffe.jpg,Archive1.zip,2000x2000,giraffe,exact filename,2014,giraffe,4.43,3.12,0.0,97
+animals,1,3,default_ns5,3.jpg,zebra.jpg,Archive(2).zip,2000x2000,zebra,exact filename,2014,zebra,4.4,3.05,0.0,97
+animals,1,4,default_ns5,4.jpg,panda.jpg,Archive(1).zip,2000x2000,panda,exact filename,2014,panda,4.55,3.02,0.0,100
+animals,1,5,default_ns5,5.jpg,ladybug03.jpg,Archive1.zip,2000x2000,ladybug03,exact filename,2014,Ladybug,4.69,2.79,0.0,97
+animals,1,6,ns6_extra,6.jpg,dolphin01.jpg,Archive.zip,2000x2000,dolphin01,exact filename,2014,dolphin,4.48,2.83,0.0,76
+animals,1,7,reserve,7.jpg,flamingo.jpg,Archive1.zip,2000x2000,flamingo,exact filename,2014,flamingo,4.43,3.17,0.0,97
+animals,1,8,reserve,8.jpg,cobra.jpg,Archive.zip,2000x2000,cobra,exact filename,2014,snake,4.05,2.83,0.0,100
+animals,1,9,reserve,9.jpg,jackrabbit.jpg,Archive1.zip,2000x2000,jackrabbit,exact filename,2014,Rabbit,4.43,2.9,0.0,97
+animals,1,10,reserve,10.jpg,duck01.jpg,Archive.zip,2000x2000,duck01,exact filename,2014,duck,4.31,3.0,0.0,100
+animals,1,11,reserve,11.jpg,monarchbutterfly.jpg,Archive(1).zip,2000x2000,monarchbutterfly,exact filename,2014,butterfly,4.62,3.24,0.0,94
+fruits,2,1,default_ns5,1.jpg,banana01.jpg,Archive.zip,2000x2000,banana,probable renamed file; verify original correspondence,2010,Banana *,4.711,2.0,0.0,97
+fruits,2,2,default_ns5,2.jpg,pineapple01a.jpg,Archive(1).zip,2000x2000,pineapple01a,exact filename,2010,Pineapple *,4.513,3.128,0.0,100
+fruits,2,3,default_ns5,3.jpg,grape01.jpg,Archive1.zip,2000x2000,grapes01,probable renamed file; verify original correspondence,2010,Grapes *,4.632,2.447,0.0,100
+fruits,2,4,default_ns5,4.jpg,strawberry.jpg,Archive(2).zip,2000x2000,strawberry,exact filename,2010,Strawberry *,4.641,2.103,0.0,91
+fruits,2,5,default_ns5,5.jpg,pear01.jpg,Archive(1).zip,2000x2000,pear01,exact filename,2010,Pear *,4.538,2.053,0.0,100
+fruits,2,6,ns6_extra,6.jpg,kiwi03.jpg,Archive1.zip,2000x2000,kiwi03,exact filename,2014,Kiwi,4.71,2.38,0.0,100
+fruits,2,7,reserve,7.jpg,apple07.jpg,Archive.zip,2000x2000,apple07,exact filename,2010,Apple *,4.564,1.789,0.0,97
+fruits,2,8,reserve,8.jpg,watermelon01.jpg,Archive(2).zip,2000x2000,watermelon,probable renamed file; verify original correspondence,2010,Water melon *,4.605,2.184,0.0,100
+fruits,2,9,reserve,9.jpg,orange.jpg,Archive(1).zip,2000x2000,orange,exact filename,2010,Orange *,4.667,1.923,0.0,100
+fruits,2,10,reserve,10.jpg,blackberry.jpg,Archive.zip,2000x2000,blackberry,exact filename,2010,Blackberry,4.237,2.684,2.564,97
+fruits,2,11,reserve,11.jpg,lemon02.jpg,Archive1.zip,2000x2000,lemon02,exact filename,2010,Lemon *,4.615,2.231,0.0,97
+vegetables,3,1,default_ns5,1.jpg,carrot01.jpg,Archive.zip,2000x2000,carrot,probable renamed file; verify original correspondence,2010,Carrot *,4.395,1.868,0.0,97
+vegetables,3,2,default_ns5,2.jpg,broccoli01a.jpg,Archive.zip,2000x2000,broccoli01a,exact filename,2010,Broccoli,4.657,2.743,0.0,100
+vegetables,3,3,default_ns5,3.jpg,mushroom01.jpg,Archive(1).zip,2000x2000,mushroom01,exact filename,2010,Mushroom *,4.641,2.308,0.0,94
+vegetables,3,4,default_ns5,4.jpg,pepper04a.jpg,Archive(1).zip,2000x2000,pepper04a,exact filename,2010,Red pepper *,4.59,2.179,0.0,100
+vegetables,3,5,default_ns5,5.jpg,onion.jpg,Archive(1).zip,2000x2000,onion,exact filename,2010,Onion *,4.564,2.231,0.0,97
+vegetables,3,6,ns6_extra,6.jpg,corn02.jpg,Archive.zip,2000x2000,corn02,exact filename,2014,corn,4.81,2.4,0.0,100
+vegetables,3,7,reserve,7.jpg,eggplant.jpg,Archive1.zip,2000x2000,eggplant,exact filename,2010,Eggplant,4.0,2.205,0.0,94
+vegetables,3,8,reserve,8.jpg,garlic01a.jpg,Archive1.zip,2000x2000,garlic01a,exact filename,2010,Garlic,4.564,2.41,0.0,97
+vegetables,3,9,reserve,9.jpg,lettuce.jpg,Archive1.zip,2000x2000,lettuce,exact filename,2010,Lettuce *,4.641,3.026,0.0,97
+vegetables,3,10,reserve,10.jpg,englishcucumber.jpg,Archive1.zip,2000x2000,englishcucumber,exact filename,2014,cucumber,4.74,1.86,0.0,100
+vegetables,3,11,reserve,11.jpg,pumpkin.jpg,Archive(1).zip,2000x2000,pumpkin,exact filename,2014,Pumpkin,4.71,2.29,0.0,88
+vehicles,4,1,default_ns5,1.jpg,car.jpg,Archive.zip,2000x2000,car,exact filename,2014,Car,4.57,2.98,0.0,97
+vehicles,4,2,default_ns5,2.jpg,cessna.jpg,Archive.zip,2000x2000,cessna,exact filename,2014,Airplane,4.1,2.9,0.0,97
+vehicles,4,3,default_ns5,3.jpg,sailboat.jpg,Archive(1).zip,2000x2000,sailboat,exact filename,2014,Sailboat,4.07,3.24,0.0,94
+vehicles,4,4,default_ns5,4.jpg,schoolbus.jpg,Archive(2).zip,2000x2000,schoolbus,exact filename,2014,school bus,4.76,2.69,0.0,94
+vehicles,4,5,default_ns5,5.jpg,motorcycle.jpg,Archive(1).zip,2000x2000,motorcycle,exact filename,2014,motorcycle,4.55,3.48,0.0,100
+vehicles,4,6,ns6_extra,6.jpg,helicopter.jpg,Archive1.zip,2000x2000,helicopter,exact filename,2014,helicopter,4.24,3.45,0.0,82
+vehicles,4,7,reserve,7.jpg,bulldozer.jpg,Archive.zip,2000x2000,bulldozer,exact filename,2014,Bulldozer,4.12,3.37,2.0,91
+vehicles,4,8,reserve,8.jpg,locomotive.jpg,Archive1.zip,2000x2000,locomotive,exact filename,2014,Train,3.88,3.61,5.0,97
+vehicles,4,9,reserve,9.jpg,rowboat.jpg,Archive(1).zip,2000x2000,rowboat,exact filename,2014,boat,4.0,2.21,5.0,77
+vehicles,4,10,reserve,10.jpg,tractor.jpg,Archive(2).zip,2000x2000,tractor,exact filename,2014,tractor,3.98,3.38,0.0,97
+vehicles,4,11,reserve,11.jpg,dumptruck.jpg,Archive.zip,2000x2000,dumptruck,exact filename,2014,truck,4.5,3.21,0.0,100
+sports_equipment,5,1,default_ns5,1.jpg,basketball01.jpg,Archive.zip,2000x2000,basketball01,exact filename,2014,Basketball,4.79,1.83,0.0,94
+sports_equipment,5,2,default_ns5,2.jpg,tennisracket.jpg,Archive(2).zip,2000x2000,tennisracket,exact filename,2014,Tennis racket,4.36,2.19,0.0,97
+sports_equipment,5,3,default_ns5,3.jpg,baseballglove.jpg,Archive.zip,2000x2000,baseballglove,exact filename,2014,baseball glove,4.33,2.4,0.0,85
+sports_equipment,5,4,default_ns5,4.jpg,rollerblade.jpg,Archive(1).zip,2000x2000,rollerblade,exact filename,2014,Rollerblade,4.57,2.74,0.0,91
+sports_equipment,5,5,default_ns5,5.jpg,footballhelmet.jpg,Archive1.zip,2000x2000,footballhelmet,exact filename,2014,football helmet,4.31,2.21,0.0,85
+sports_equipment,5,6,ns6_extra,6.jpg,snowboard.jpg,Archive(2).zip,2000x2000,snowboard,exact filename,2014,Snowboard,4.5,2.29,0.0,97
+sports_equipment,5,7,reserve,7.jpg,skateboard.jpg,Archive(2).zip,2000x2000,skateboard,exact filename,2014,skateboard,4.52,1.88,0.0,71
+sports_equipment,5,8,reserve,8.jpg,golfbag.jpg,Archive1.zip,2000x2000,golfbag,exact filename,2014,Golf clubs,4.14,2.93,0.0,91
+sports_equipment,5,9,reserve,9.jpg,punchingbag.jpg,Archive(1).zip,2000x2000,punchingbag,exact filename,2014,punching bag,4.4,1.88,0.0,85
+sports_equipment,5,10,reserve,10.jpg,hockeystick.jpg,Archive1.zip,2000x2000,hockeystick,exact filename,2014,hockey stick,4.62,1.55,0.0,94
+sports_equipment,5,11,reserve,11.jpg,skigoggles01.jpg,Archive(2).zip,2000x2000,skigoggles01,exact filename,2014,Ski goggles,4.26,1.83,0.0,85
+musical_instruments,6,1,default_ns5,1.jpg,acousticguitar02.jpg,Archive.zip,2000x2000,acousticguitar02,exact filename,2014,guitar,4.52,2.45,0.0,100
+musical_instruments,6,2,default_ns5,2.jpg,uprightpiano01.jpg,Archive(2).zip,2000x2000,uprightpiano01,exact filename,2014,Piano,4.67,2.98,0.0,100
+musical_instruments,6,3,default_ns5,3.jpg,drumset.jpg,Archive.zip,2000x2000,drumset,exact filename,2014,Drum set,4.71,2.95,0.0,97
+musical_instruments,6,4,default_ns5,4.jpg,trumpet.jpg,Archive(2).zip,2000x2000,trumpet,exact filename,2014,trumpet,4.38,2.52,0.0,97
+musical_instruments,6,5,default_ns5,5.jpg,xylophone.jpg,Archive(2).zip,2000x2000,xylophone,exact filename,2014,xylophone,4.07,2.69,0.0,100
+musical_instruments,6,6,ns6_extra,6.jpg,accordion01.jpg,Archive.zip,2000x2000,accordion01,exact filename,2014,Accordion,4.26,3.33,0.0,100
+musical_instruments,6,7,reserve,7.jpg,harmonica.jpg,Archive1.zip,2000x2000,harmonica,exact filename,2014,harmonica,4.31,2.5,0.0,94
+musical_instruments,6,8,reserve,8.jpg,tambourine03.jpg,Archive(2).zip,2000x2000,tambourine03,exact filename,2014,Tambourine,4.19,2.36,0.0,97
+musical_instruments,6,9,reserve,9.jpg,triangle.jpg,Archive(2).zip,2000x2000,triangle,exact filename,2014,triangle,4.05,1.45,2.0,91
+musical_instruments,6,10,reserve,10.jpg,recorder04.jpg,Archive(1).zip,2000x2000,recorder04,exact filename,2014,Recorder,4.5,2.05,0.0,91
+musical_instruments,6,11,reserve,11.jpg,cymbal.jpg,Archive.zip,2000x2000,cymbal,exact filename,2014,Cymbals,4.12,1.85,0.0,94
+furniture,7,1,default_ns5,1.jpg,chair.jpg,Archive.zip,2000x2000,chair,exact filename,2014,chair,4.83,1.64,0.0,100
+furniture,7,2,default_ns5,2.jpg,bed.jpg,Archive.zip,2000x2000,bed,exact filename,2014,bed,4.8,1.98,0.0,94
+furniture,7,3,default_ns5,3.jpg,couch02.jpg,Archive.zip,2000x2000,couch02,exact filename,2014,Couch,4.81,2.12,0.0,97
+furniture,7,4,default_ns5,4.jpg,bookshelf.jpg,Archive.zip,2000x2000,bookshelf,exact filename,2014,Bookshelf,4.74,1.6,0.0,88
+furniture,7,5,default_ns5,5.jpg,table01.jpg,Archive(2).zip,2000x2000,table01,exact filename,2014,table,4.79,1.71,0.0,100
+furniture,7,6,ns6_extra,6.jpg,floorlamp.jpg,Archive1.zip,2000x2000,floorlamp,exact filename,2014,lamp,4.57,2.07,0.0,61
+furniture,7,7,reserve,7.jpg,dresser02.jpg,Archive.zip,2000x2000,dresser02,exact filename,2014,Dresser,4.55,2.19,0.0,100
+furniture,7,8,reserve,8.jpg,mirror02.jpg,Archive(1).zip,2000x2000,mirror02,exact filename,2014,mirror,4.52,2.05,0.0,67
+furniture,7,9,reserve,9.jpg,gardenswing.jpg,Archive1.zip,2000x2000,gardenswing,exact filename,2014,Garden swing,4.12,2.45,0.0,88
+furniture,7,10,reserve,10.jpg,coatrack.jpg,Archive.zip,2000x2000,coatrack,exact filename,2014,Coat rack,4.55,1.69,0.0,70
+furniture,7,11,reserve,11.jpg,stool01.jpg,Archive(2).zip,2000x2000,stool01,exact filename,2014,Stool,4.67,1.81,0.0,97
+tools,8,1,default_ns5,1.jpg,hammer01.jpg,Archive1.zip,2000x2000,hammer01,exact filename,2010,Hammer *,4.154,2.154,0.0,97
+tools,8,2,default_ns5,2.jpg,drill01b.jpg,Archive.zip,2000x2000,drill01b,exact filename,2010,Drill,3.919,3.25,0.0,91
+tools,8,3,default_ns5,3.jpg,measuringtape01.jpg,Archive(1).zip,2000x2000,measuringtape01,exact filename,2010,Measuring tape,4.077,2.641,0.0,94
+tools,8,4,default_ns5,4.jpg,hedgeshears.jpg,Archive1.zip,2000x2000,hedgeshears,exact filename,2014,Shears,4.0,2.22,0.0,97
+tools,8,5,default_ns5,5.jpg,stepladder.jpg,Archive(2).zip,2000x2000,stepladder,exact filename,2014,ladder,4.62,1.76,0.0,82
+tools,8,6,ns6_extra,6.jpg,toolbox02.jpg,Archive(2).zip,2000x2000,toolbox02,exact filename,2014,Toolbox,4.36,2.07,0.0,79
+tools,8,7,reserve,7.jpg,saw02b.jpg,Archive(2).zip,2000x2000,saw02b,exact filename,2010,Saw *,3.711,2.162,0.0,91
+tools,8,8,reserve,8.jpg,chainsaw.jpg,Archive.zip,2000x2000,chainsaw,exact filename,2014,Chainsaw,4.38,2.71,0.0,94
+tools,8,9,reserve,9.jpg,screwdriver04b.jpg,Archive(2).zip,2000x2000,screwdriver04b,exact filename,2010,Screwdriver *,4.128,2.333,0.0,94
+tools,8,10,reserve,10.jpg,shovel01.jpg,Archive(2).zip,2000x2000,shovel01,exact filename,2014,shovel,4.71,1.52,0.0,88
+tools,8,11,reserve,11.jpg,stubbywrench01a.jpg,Archive(2).zip,2000x2000,stubbywrench01a,exact filename,2014,wrench,4.41,1.66,0.0,100
+clothing,9,1,default_ns5,1.jpg,tshirt.jpg,Archive(2).zip,2000x2000,tshirt,exact filename,2010,T-shirt,4.641,1.667,0.0,100
+clothing,9,2,default_ns5,2.jpg,jeans01.jpg,Archive1.zip,2000x2000,jeans01,exact filename,2014,jeans,4.67,1.86,0.0,97
+clothing,9,3,default_ns5,3.jpg,hat03b.jpg,Archive1.zip,2000x2000,hat03b,exact filename,2010,Hat *,4.026,2.763,0.0,100
+clothing,9,4,default_ns5,4.jpg,mitten04.jpg,Archive(1).zip,2000x2000,mitten04,exact filename,2010,Mitten *,4.289,2.282,0.0,100
+clothing,9,5,default_ns5,5.jpg,boot02b.jpg,Archive.zip,2000x2000,boot02b,exact filename,2010,Boot *,4.447,2.289,0.0,100
+clothing,9,6,ns6_extra,6.jpg,scarf.jpg,Archive(2).zip,2000x2000,scarf,exact filename,2010,Scarf,4.526,2.077,0.0,97
+clothing,9,7,reserve,7.jpg,belt02a.jpg,Archive.zip,2000x2000,belt02a,exact filename,2010,Belt *,4.385,2.026,0.0,91
+clothing,9,8,reserve,8.jpg,sunglasses04.jpg,Archive(2).zip,2000x2000,sunglasses04,exact filename,2010,Sunglasses,4.462,2.41,0.0,70
+clothing,9,9,reserve,9.jpg,bowtie.jpg,Archive.zip,2000x2000,bowtie,exact filename,2014,Bowtie,4.55,2.07,0.0,91
+clothing,9,10,reserve,10.jpg,swimsuit.jpg,Archive(2).zip,2000x2000,swimsuit,exact filename,2014,Shorts,4.67,2.1,0.0,94
+clothing,9,11,reserve,11.jpg,sock01a.jpg,Archive(2).zip,2000x2000,sock01a,exact filename,2010,Sock *,4.487,2.026,0.0,100
+kitchenware,10,1,default_ns5,1.jpg,fork03c.jpg,Archive1.zip,2000x2000,fork03c,exact filename,2010,Fork *,4.615,2.154,0.0,97
+kitchenware,10,2,default_ns5,2.jpg,Removed/mug05.jpg,Archive(1).zip,2000x2000,mug05,exact filename,2014,Mug,4.88,1.38,0.0,88
+kitchenware,10,3,default_ns5,3.jpg,fryingpan02a.jpg,Archive1.zip,2000x2000,fryingpan02a,exact filename,2010,Frying pan *,4.41,2.462,0.0,100
+kitchenware,10,4,default_ns5,4.jpg,grater01a.jpg,Archive1.zip,2000x2000,grater01a,exact filename,2010,Grater,4.333,2.692,0.0,94
+kitchenware,10,5,default_ns5,5.jpg,blender.jpg,Archive.zip,2000x2000,blender,exact filename,2014,Blender,4.52,2.29,0.0,94
+kitchenware,10,6,ns6_extra,6.jpg,plate01b.jpg,Archive(1).zip,2000x2000,plate01b,exact filename,2010,Plate,4.641,1.718,0.0,100
+kitchenware,10,7,reserve,7.jpg,kettle01.jpg,Archive1.zip,2000x2000,kettle01,exact filename,2010,Kettle *,4.205,2.231,0.0,97
+kitchenware,10,8,reserve,8.jpg,Removed/muffintray01.jpg,Archive(1).zip,2000x2000,muffintray01,exact filename,2014,Muffin tray,4.69,1.9,0.0,97
+kitchenware,10,9,reserve,9.jpg,wineglass01.jpg,Archive(2).zip,2000x2000,wineglass01,exact filename,2010,Wine glass *,4.462,2.474,0.0,100
+kitchenware,10,10,reserve,10.jpg,spatula03.jpg,Archive(2).zip,2000x2000,spatula03,exact filename,2010,Spatula,4.359,2.128,0.0,100
+kitchenware,10,11,reserve,11.jpg,measuringcup01.jpg,Archive(1).zip,2000x2000,measuringcup01,exact filename,2010,Measuring cup,4.256,2.538,0.0,97
