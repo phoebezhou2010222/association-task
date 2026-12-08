@@ -56,8 +56,7 @@
   root.remove();
   jsPsych.init({timeline,show_progress_bar:true,auto_update_progress_bar:false,on_finish:()=>{
     phase='complete';activeTrial=null;checkpoint('complete');
-    document.body.innerHTML='<main id="startup"><h2>Prototype complete</h2><p>No data have been uploaded. Save your demo files below.</p><button id="saveCSV">Download trial CSV</button> <button id="saveJSON">Download session JSON</button><p id="status"></p></main>';
-    document.getElementById('status').textContent=storageOK?'A local checkpoint was also saved in this browser.':'Local checkpoint unavailable; please download your data.';
+    document.body.innerHTML='<main id="startup"><h2>Experiment complete</h2><p>No data have been uploaded. Save your files below.</p><button id="saveCSV">Download trial CSV</button> <button id="saveJSON">Download session JSON</button><p id="status"></p></main>';
     document.getElementById('saveCSV').onclick=()=>RLWM.download(`rlwm-${sessionId}.csv`,RLWM.csv(rows),'text/csv');
     document.getElementById('saveJSON').onclick=()=>RLWM.download(`rlwm-${sessionId}.json`,JSON.stringify(payload('complete'),null,2),'application/json');
   }});

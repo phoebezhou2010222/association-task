@@ -14,7 +14,7 @@ const RLWM_INSTRUCTIONS = [
   '<p class="center-content">Each picture has one correct key. More than one picture may share a key.</p>',
 
   '<p class="center-content">Each time you see a picture, press <b>[1]</b>, <b>[2]</b> or <b>[3]</b> on the top row of your keyboard.</p>' +
-  '<p class="center-content">We recommend using your left hand, but if your right hand feels more comfortable, you may use it instead. Keep the same hand throughout the task.</p>' +
+  '<p class="center-content">Place your fingers on keys 1, 2, and 3. We recommend using your left hand, but if your right hand feels more comfortable, you may use it instead. Keep the same hand throughout the task.</p>' +
   '<div class="finger-guides"><img src="img/fingerPos_left.png" alt="Left hand: ring, middle, index fingers on keys 1, 2, 3"><img src="img/fingerPos_right.png" alt="Right hand: index, middle, ring fingers on keys 1, 2, 3"></div>',
 
   '<p class="center-content">You have up to '+RLWM_CONFIG.stimulusMs/1000+' seconds to respond to each picture.</p>' +
