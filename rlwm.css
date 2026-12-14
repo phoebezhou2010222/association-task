@@ -18,3 +18,11 @@ body { margin:0; }
 .finger-guides img {width:min(360px,40vw);height:auto;object-fit:contain;}
 .feedback-examples {display:flex;justify-content:center;gap:42px;flex-wrap:wrap;margin:30px auto 10px;}
 .feedback-example {width:min(180px,30vw);height:auto;outline:10px solid transparent;}
+
+/* Page 2: the original four Canva slides, in reading order. */
+.rlwm-learning-instructions {width:min(1120px,86vw);margin:0 auto;line-height:1.35;}
+.rlwm-learning-instructions h2 {margin:8px 0 12px;}
+.rlwm-learning-instructions p {margin:8px auto;max-width:980px;}
+.rlwm-example-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px auto;}
+.rlwm-example-grid img {display:block;width:100%;height:auto;box-sizing:border-box;border:1px solid #ddd;}
+@media (max-width:740px) {.rlwm-example-grid {grid-template-columns:1fr;}}

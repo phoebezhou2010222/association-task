@@ -36,13 +36,13 @@ const RLWM = (()=>{
     return prefix.concat(best);
   }
   function makeBlock({number,group,n,reps,distribution,config,rng,prefixTemplate}){
-    const poolSize=number===0?n:(config.imagePoolSize??n);
+    const poolSize=number===0?group.images.length:Math.min(config.imagePoolSize??group.images.length,group.images.length);
     if(!Number.isInteger(poolSize)||poolSize<n||poolSize>group.images.length)throw Error('Invalid image pool size');
     const seq=makeSequence(n,reps,rng,prefixTemplate), actions=mapping(distribution,rng), images=shuffle(group.images.slice(0,poolSize),rng).slice(0,n);
     if(images.length!==n||actions.length!==n)throw Error('Stimuli or mapping length mismatch');
     const total=n*reps,levels=shuffle(config.itiMs,rng),pool=Array.from({length:total},(_,i)=>levels[i%levels.length]);
     const itis=shuffle(pool,rng),seen=Array(n).fill(0);
-    const trials=seq.map((s,t)=>({block:number,ns:n,time:t+1,stimseq:s+1,imageseq:group.images.indexOf(images[s])+1,folderseq:group.folder,iterseq:++seen[s],corAseq:actions[s],distribution:distribution.join('-'),iti_ms:itis[t],stimulus_path:images[s]}));
+    const trials=seq.map((s,t)=>({block:number,ns:n,time:t+1,stimseq:s+1,imageseq:group.imageIds[group.images.indexOf(images[s])],folderseq:group.folder,iterseq:++seen[s],corAseq:actions[s],distribution:distribution.join('-'),iti_ms:itis[t],stimulus_path:images[s]}));
     return {number,category:group.category,folder:group.folder,images,actions,distribution,trials};
   }
   function makePractice(config,stimuli,rng){return makeBlock({number:0,group:stimuli.practice,n:config.practiceSetSize,reps:config.practiceRepetitions,distribution:[1,1,0],config,rng});}
